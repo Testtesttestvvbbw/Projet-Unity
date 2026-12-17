@@ -54,6 +54,7 @@
   <ItemGroup>
     <Compile Include="Assets\AssetStore\KTinteractiveProp\Scripts\LookMainCamera.cs" />
     <Compile Include="Assets\TutorialInfo\Scripts\Readme.cs" />
+    <Compile Include="Assets\musique aison.cs" />
     <Compile Include="Assets\AssetStore\KTinteractiveProp\Scripts\AnimProp.cs" />
   </ItemGroup>
   <ItemGroup>
