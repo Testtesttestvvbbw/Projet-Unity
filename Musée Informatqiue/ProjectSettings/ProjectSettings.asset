@@ -929,11 +929,11 @@ PlayerSettings:
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
   enableDirectStorage: 0
-  cloudProjectId: 5ae00cc0-c1f6-4a75-a6c8-b63e2235337d
+  cloudProjectId: 3b206497-912b-40a5-b162-0d1b07b95d4d
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: "Mus\xE9e Informatqiue"
-  organizationId: unity_0e0991d980346479d225
+  projectName: Test
+  organizationId: unity_0bed37e73eec523d81bc
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
   hmiLoadingImage: {fileID: 0}
