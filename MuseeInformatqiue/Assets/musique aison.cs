@@ -3,20 +3,18 @@ using UnityEngine;
 public class MusiqueMaison : MonoBehaviour
 {
     public AudioSource musique;
+    private BoxCollider zone;
 
-    private void OnTriggerEnter(Collider other)
+    void Start()
     {
-        if (other.CompareTag("MainCamera"))
-        {
-            musique.Pause();
-        }
+        zone = GetComponent<BoxCollider>();
     }
 
-    private void OnTriggerExit(Collider other)
+    void Update()
     {
-        if (other.CompareTag("MainCamera"))
-        {
-            musique.UnPause();
-        }
+        if (musique == null || zone == null || Camera.main == null) return;
+
+        bool dansLaMaison = zone.bounds.Contains(Camera.main.transform.position);
+        musique.mute = dansLaMaison;
     }
 }
