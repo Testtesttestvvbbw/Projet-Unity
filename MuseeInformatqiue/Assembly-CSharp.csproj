@@ -53,6 +53,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\AssetStore\KTinteractiveProp\Scripts\LookMainCamera.cs" />
+    <Compile Include="Assets\tapeclavier.cs" />
     <Compile Include="Assets\TutorialInfo\Scripts\Readme.cs" />
     <Compile Include="Assets\musique aison.cs" />
     <Compile Include="Assets\AssetStore\KTinteractiveProp\Scripts\AnimProp.cs" />
@@ -70,12 +71,18 @@
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Surface.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap-Custom-Atlas.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF.shader" />
+    <None Include="Assets\npc_casual_set_00\readme.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile SSD.shader" />
     <None Include="Assets\TextMesh Pro\Resources\LineBreaking Leading Characters.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMPro_Properties.cginc" />
     <None Include="Assets\TextMesh Pro\Shaders\TMPro_Surface.cginc" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile SpaceWarp.shader" />
     <None Include="Assets\TextMesh Pro\Resources\LineBreaking Following Characters.txt" />
+    <None Include="Assets\AssetStore\JibokjaeComplex\Shaders\M_JOJ_WhitePaperCover.shader" />
+    <None Include="Assets\AssetStore\JibokjaeComplex\Shaders\M_JOJ_PatternCelling_AC.shader" />
+    <None Include="Assets\AssetStore\SajeongjeonComplex\Shaders\M_MCJ_Celling.shader" />
+    <None Include="Assets\AssetStore\SajeongjeonComplex\Shaders\M_CCJ_Celling.shader" />
+    <None Include="Assets\AssetStore\HeungnyemunComplex\Shaders\MI_HNM_Celling.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF SSD SpaceWarp.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Masking.shader" />
     <None Include="Assets\SkySeries Freebie\Hdri setup.txt" />
