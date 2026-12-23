@@ -9,12 +9,18 @@ using UnityEditor.PackageManager.Requests;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.XR.Interaction.Toolkit;
+#if UNITY_6000_5_OR_NEWER
+using Unity.Scripting.LifecycleManagement;
+#endif
 
 namespace UnityEditor.XR.Interaction.Toolkit.Samples
 {
     /// <summary>
     /// Unity Editor class which registers Project Validation rules for the Starter Assets sample package.
     /// </summary>
+#if UNITY_6000_5_OR_NEWER
+    [NoAutoStaticsCleanup]
+#endif
     class StarterAssetsSampleProjectValidation
     {
         const string k_Category = "XR Interaction Toolkit";
@@ -103,6 +109,7 @@ namespace UnityEditor.XR.Interaction.Toolkit.Samples
                         Error = InputSystem.actions != null && (InputSystem.actions.name == k_InputActionAssetName || AssetDatabase.AssetPathToGUID(AssetDatabase.GetAssetPath(InputSystem.actions)) == k_InputActionAssetGuid),
                     });
 
+#if !UNITY_7000_0_OR_NEWER
                 s_BuildValidationRules.Add(
                     new BuildValidationRule
                     {
@@ -114,6 +121,7 @@ namespace UnityEditor.XR.Interaction.Toolkit.Samples
                         FixItAutomatic = false,
                         Error = true,
                     });
+#endif
             }
 
             foreach (var buildTargetGroup in s_BuildTargetGroups)
