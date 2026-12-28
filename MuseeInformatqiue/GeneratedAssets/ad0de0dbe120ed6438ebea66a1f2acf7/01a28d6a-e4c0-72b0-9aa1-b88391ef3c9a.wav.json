@@ -1,0 +1,15 @@
+{
+    "asset": "ad0de0dbe120ed6438ebea66a1f2acf7",
+    "fileName": "01a28d6a-e4c0-72b0-9aa1-b88391ef3c9a.wav",
+    "prompt": "Bonjour, bienvenue au musée de l’informatique !",
+    "negativePrompt": "",
+    "model": "elevenlabs-multilingual-v2",
+    "modelName": "ElevenLabs Multilingual V2",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "duration": 10.0,
+    "autoTrim": false,
+    "hasReference": false,
+    "voice": "Laura"
+}
